@@ -8,9 +8,9 @@ It is a request to solve a bug that was occurring when the user is trying to sig
 
 **Given** the User tries to sign in with _Access Interface_ <br>
 **When** the Facebook sign in flow starts<br>
-**And** the User presses the Android system back button<br>
+  **And** the User presses the Android system back button<br>
 **Then** the User is prompted back to the FirebaseUI provider choose screen <br>
-**And** a Toast message with the text “Sign in process canceled” is shown. <br>
+  **And** a Toast message with the text “Sign in process canceled” is shown. <br>
 
 _Access Interface_ <br>
 | Facebook |<br>
