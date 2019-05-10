@@ -22,7 +22,7 @@ The issue was reported informing the following steps to reproduce the problem:
 **And* the loading animation stops
 **And* a Toast message with the text “Account is disabled by the administrator” is shown. 
 
-[Diagram of Sequence](https://i.imgur.com/7cWqnuU.png)
+![Diagram of Sequence](https://i.imgur.com/7cWqnuU.png)
 
 # Design of the fix
 
