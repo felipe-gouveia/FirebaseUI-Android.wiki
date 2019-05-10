@@ -4,7 +4,7 @@ It is a request to solve a bug that was occurring when the user is trying to sig
 
 # Requirements
 
-All android devices. <br>
+* Target platforms: All android devices. <br>
 
 **Given** the User tries to sign in with _Access Interface_ <br>
 **When** the Facebook sign in flow starts<br>
