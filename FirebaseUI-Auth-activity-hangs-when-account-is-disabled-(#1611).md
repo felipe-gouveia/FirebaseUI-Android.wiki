@@ -45,3 +45,8 @@ Changes made to SocialProviderResponseHandler.java:
 ## Design of the fix
 
 The solve this issue was necessary to add a new test condition on the failure handler to verify if the current error is a FirebaseAuthInvalidUserException. When the error is of the expected type, adds a message to the UI to inform the user about the inactive account problem. 
+
+## Submit the fix
+
+It was created a Pull Request on the project's Github and can be found at https://github.com/firebase/FirebaseUI-Android/pull/1632. Although it hasn't been merged yet, it has positive feedback from the core contributor.
+
