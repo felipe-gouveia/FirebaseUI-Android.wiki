@@ -1,11 +1,5 @@
 # The issue
 
-## FirebaseUI Auth activity hangs when account is disabled (#1611)
-
-**Issue description & Requirements**
-
-***
-
 There is an issue when you have an inactive account and tries to login through Firebase UI using that account. The user tries to log in and get stuck with the animation that never finishes.
 
 To solution proposed to solve this issue, was show a message that tells the user the account is disabled and can not be used to log in. 
@@ -16,6 +10,13 @@ The issue was reported informing the following steps to reproduce the problem:
 2. Attempt to log in using that account through Firebase UI pre-made activity
 3. Wait animation begins at the top of the screen, a translucent overlay appears
 4. Activity hangs and never completes. No output or errors of any kind.
+
+# Requirements
+
+Given the User tries to sign in with A inactive account
+When the Facebook sign-in flow starts
+Then the User sees an animation during a few moments
+And a Toast message with the text “Account is disabled by the administrator” is shown. 
 
 Changes to the source code files
 
