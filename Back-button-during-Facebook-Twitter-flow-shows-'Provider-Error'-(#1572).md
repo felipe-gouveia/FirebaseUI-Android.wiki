@@ -17,6 +17,7 @@ _Access Interface_ <br>
 | Twitter  |<br>
 
 # Design of the fix
+
 In order to fix the issue we implemented the facebook we changed the onCancel method to this:<br>
 
 `public void onCancel() {                    `<br>
