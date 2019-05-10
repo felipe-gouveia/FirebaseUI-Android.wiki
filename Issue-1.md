@@ -18,10 +18,6 @@ _Access Interface_ <br>
 The result was that the FirebaseUI displays "Provider Error", so we had to fix that. 
 
 # Design of the fix
-
-# Source code files
-
-# Fix source code
 For the bug in the facebook we changed the onCancel method to this:<br>
 
 `public void onCancel() {                    `<br>
@@ -33,6 +29,11 @@ and we had to add SIGNIN_CANCELED to the ErrorCodes.java file. <br><br>
 
 
 For the twitter we couldn’t be able to fix it because there was other issue that remove part of the code that handle that TwitterSignInHandler.  https://github.com/firebase/FirebaseUI-Android/pull/1627
+
+# Source code files
+
+# Fix source code
+
 
 # Submit the fix 
 
