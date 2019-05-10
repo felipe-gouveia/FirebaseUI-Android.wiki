@@ -43,19 +43,24 @@ After that we went on to analyze the Twitter sign in situation. But we discovere
 
 # Source code files
 
-# Fix source code
-
 The source files modified on this issue were:
 * Addition of a new error code named CANCELED_BY_USER
- * com.firebase.ui.auth.ErrorCodes.java - this file contains error codes and friendly messages regarding those codes
+   * _com.firebase.ui.auth.ErrorCodes.java_ - this file contains error codes and friendly messages regarding those codes
+
+* Changes in the implementation of onCancel() callback response
+   * _com.firebase.ui.auth.data.remote.FacebookSignInHandler.java_ - this files contains the implementation logic of the facebook login callbacks (failure, cancel, success)
+
+# Fix source code
+
+Our fix was done by first creating a new error code in _ErrorCodes.java_ named "**CANCELED_BY_USER**" with a corresponding details message targetting the developers log.
 
 ![ErrorCodes.java](https://i.imgur.com/9KJSUPJ.png)
 
-
 Here we change the class FacebookSignInHandler.jav
+
 ![FacebookSignInHandler.jav](https://i.imgur.com/fy0kQjL.png)
 
 # Submit the fix 
 
-It was created a Pull Request on the project's Github and can be found at https://github.com/firebase/FirebaseUI-Android/pull/1630. Although it hasn't been merged yet, it has the positive feedback from the core contributor.
+A Pull Request on the FirebaseUI-Android project's Github with our fix to this issue can be found at https://github.com/firebase/FirebaseUI-Android/pull/1630. Although it hasn't been merged yet, we already passed the necessary checks before the code review.
 
