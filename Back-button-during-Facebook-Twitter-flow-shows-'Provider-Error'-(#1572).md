@@ -26,18 +26,19 @@ Looking into the problem we understood that the error information was being show
 
 We started by debbugging the application sign in process in order to better understand its implementation. Analyzing the **FacebookSignInHandler.java** file we understood that the problem was that the callback for when the User canceled the sign in process was wrongly implemented.
 
-`@Override`
-        `public void onCancel() {`
-            `setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(`
-                    `ErrorCodes.CANCELED_BY_USER, "Sign in process canceled")));`
-        `}`
+```
+@Override
+        public void onCancel() {
+            setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(
+                    ErrorCodes.CANCELED_BY_USER, "Sign in process canceled")));
+        }
 
-        `@Override`
-        `public void onError(FacebookException e) {`
-            `setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(`
-                    `ErrorCodes.PROVIDER_ERROR, e)));`
-`}`
-
+        @Override
+        public void onError(FacebookException e) {
+            setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(
+                    ErrorCodes.PROVIDER_ERROR, e)));
+}
+```
 In order to fix the issue we implemented the facebook we changed the onCancel method to this:<br>
 
 `public void onCancel() {                    `<br>
