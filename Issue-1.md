@@ -24,7 +24,10 @@ The result was that the FirebaseUI displays "Provider Error", so we had to fix t
 # Fix source code
 For the bug in the facebook we changed the onCancel method to this:<br>
 
-
+`public void onCancel() {                    `<br>
+	`setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(             ` <br>
+		`ErrorCodes.SIGNIN_CANCELED, new FacebookException())));            `<br>
+`}`
 
 and we had to add SIGNIN_CANCELED to the ErrorCodes.java file. <br><br>
 
