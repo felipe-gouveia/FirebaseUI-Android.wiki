@@ -13,3 +13,16 @@ All android devices. <br>
 _<Access Interface>_<br>
 | Facebook |<br>
 | Twitter  |<br>
+
+The result was that the FirebaseUI displays "Provider Error", so we had to fix that. 
+
+# Design of the fix
+
+# Source code files
+
+# Fix source code
+
+# Submit the fix 
+
+It was created a Pull Request on the project's Github and can be found at https://github.com/firebase/FirebaseUI-Android/pull/1630. Although it hasn't been merged yet, it has the positive feedback from the core contributor.
+
