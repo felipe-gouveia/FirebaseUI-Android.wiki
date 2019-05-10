@@ -24,7 +24,7 @@ Looking into the problem we understood that the error information was being show
 * No response from Facebook/Twitter Auth library callbacks when user cancelled the sign in process;
 * Call to wrong method when sign in "canceled" was received.
 
-We started by debbugging the application sign in process in order to better understand its implementation. Analyzing the **FacebookSignInHandler.java** file we understood that the problem was that the callback for when the User canceled the sign in process was wrongly implemented.
+We started by debugging the application sign in process in order to better understand its implementation. Analyzing the **FacebookSignInHandler.java** file we understood that the problem was that the callback for when the User canceled the sign in process was wrongly implemented.
 
 ```
 @Override
@@ -38,14 +38,8 @@ We started by debbugging the application sign in process in order to better unde
                     ErrorCodes.PROVIDER_ERROR, e)));
 }
 ```
-In order to fix the issue we implemented the facebook we changed the onCancel method to this:<br>
 
-`public void onCancel() {                    `<br>
-	`setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(             ` <br>
-		`ErrorCodes.SIGNIN_CANCELED, new FacebookException())));            `<br>
-`}`
-
-and we had to add SIGNIN_CANCELED to the ErrorCodes.java file. <br><br>
+After that we went on to analyze the Twitter sign in situation. But we discovered that in 31 Oct 2018 forward Twitter Kit SDK was abandoned and that means that the **TwitterSignInHandler.java ** is in removal process. There is a issue regarding that: [Remove TwitterSignInHandler because its dependency TwitterKit is deprecated.](https://github.com/firebase/FirebaseUI-Android/issues/1626)
 
 
 For the twitter we couldn’t be able to fix it because there was other issue that remove part of the code that handle that TwitterSignInHandler.  https://github.com/firebase/FirebaseUI-Android/pull/1627
