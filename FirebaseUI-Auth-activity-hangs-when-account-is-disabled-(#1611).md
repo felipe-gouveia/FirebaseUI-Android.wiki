@@ -13,9 +13,13 @@ The issue was reported informing the following steps to reproduce the problem:
 
 # Requirements
 
-**Given* the User tries to sign in with A inactive account
+* Target platforms: Android API 16+ devices. <br>
+
+**Given* the User tries to sign in with a disabled user account
+**And* the User has internet connection
 **When* the Facebook sign-in flow starts
-**Then* the User sees an animation during a few moments
+**Then* the User sees a loading animation for a few moments
+**And* the loading animation stops
 **And* a Toast message with the text “Account is disabled by the administrator” is shown. 
 
 Changes to the source code files
