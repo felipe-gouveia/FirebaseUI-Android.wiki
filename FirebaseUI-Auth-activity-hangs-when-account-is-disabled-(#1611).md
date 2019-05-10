@@ -1,5 +1,5 @@
 # The issue
-The issue can be found at [#1572](https://github.com/firebase/FirebaseUI-Android/issues/1611). 
+The issue can be found at [#1611](https://github.com/firebase/FirebaseUI-Android/issues/1611). 
 When you have a disabled account in Firebase console and try to login through FirebaseUI using that account then the user gets stuck with an animation that never finishes.
 
 The solution proposed to solve this issue, was show a message that tells the user the account is disabled and can not be used to log in. 
@@ -22,9 +22,28 @@ The issue was reported informing the following steps to reproduce the problem:
 **And* the loading animation stops
 **And* a Toast message with the text “Account is disabled by the administrator” is shown. 
 
-Changes to the source code files
+# Design of the fix
 
-***
+Looking into the problem we understood that the animation was perpetually being shown because of one of this situations:
+
+* Facebook Auth would'nt provide a callback when the sign in failed because of disabled account issues;
+* The failed response was not being handled properly
+
+We started by debugging the application sign in process with disabled accounts to understand what was the flow through the implementation. Analyzing the **SocialProviderResponseHandler.java** file we understood that the problem was that we were handled a response callback, but the type of exception being thrown was not being properly handled.
+
+The source files modified on this issue were:
+* Addition of a new error message to the user
+   * _**app/src/main/res/values/strings.xml**_ - this file contains string values for different texts.
+
+* Addition of a new error code named ERROR_USER_DISABLED
+   * _**com.firebase.ui.auth.ErrorCodes.java**_ - this file contains error codes and friendly messages regarding those codes.
+
+* Changes in the implementation of onFailure() callback response
+   * _**com.firebase.ui.auth.viewmodel.idp.SocialProviderResponseHandler.java**_ - this files contains the some implementation logic to handle response from the sign in providers and bring the credentials activity up.
+
+
+
+# Fix source code
 
 To fix this issue, was necessary to change 4 files.
 
