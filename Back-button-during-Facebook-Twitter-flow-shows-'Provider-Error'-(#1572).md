@@ -39,10 +39,7 @@ We started by debugging the application sign in process in order to better under
 }
 ```
 
-After that we went on to analyze the Twitter sign in situation. But we discovered that in 31 Oct 2018 forward Twitter Kit SDK was abandoned and that means that the **TwitterSignInHandler.java ** is in removal process. There is a issue regarding that: [Remove TwitterSignInHandler because its dependency TwitterKit is deprecated.](https://github.com/firebase/FirebaseUI-Android/issues/1626)
-
-
-For the twitter we couldn’t be able to fix it because there was other issue that remove part of the code that handle that TwitterSignInHandler.  https://github.com/firebase/FirebaseUI-Android/pull/1627
+After that we went on to analyze the Twitter sign in situation. But we discovered that in 31 Oct 2018 forward Twitter Kit SDK was abandoned and that means that the **TwitterSignInHandler.java ** is in removal process. There is an issue regarding that process: [Remove TwitterSignInHandler because its dependency TwitterKit is deprecated (#1626)](https://github.com/firebase/FirebaseUI-Android/issues/1626)
 
 # Source code files
 
