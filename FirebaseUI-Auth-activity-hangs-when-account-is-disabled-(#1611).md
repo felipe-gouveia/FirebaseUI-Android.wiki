@@ -58,7 +58,7 @@ When the User chooses only Facebook as possible provider, the failure fallback w
 
 ![AuthUiActivity.java](https://i.imgur.com/IWEIioc.png)
 
-Changes made to SocialProviderResponseHandler.java:
+The onFailure() listener was missing a check if the Exception was an instance of FirebaseAuthInvalidUserException which is the exception thrown when the user tries to sign in with a disabled account. We added this check and handled the exception properly.
 
 ![SocialProviderResponseHandler.java](https://i.imgur.com/6N2y4in.png)
 
