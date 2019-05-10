@@ -13,10 +13,10 @@ The issue was reported informing the following steps to reproduce the problem:
 
 # Requirements
 
-Given the User tries to sign in with A inactive account
-When the Facebook sign-in flow starts
-Then the User sees an animation during a few moments
-And a Toast message with the text “Account is disabled by the administrator” is shown. 
+**Given* the User tries to sign in with A inactive account
+**When* the Facebook sign-in flow starts
+**Then* the User sees an animation during a few moments
+**And* a Toast message with the text “Account is disabled by the administrator” is shown. 
 
 Changes to the source code files
 
