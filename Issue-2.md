@@ -1,1 +1,46 @@
 # The issue
+
+## FirebaseUI Auth activity hangs when account is disabled (#1611)
+
+**Issue description & Requirements**
+
+***
+
+There is an issue when you have an inactive account and tries to login through Firebase UI using that account. The user tries to log in and get stuck with the animation that never finishes.
+
+To solution proposed to solve this issue, was show a message that tells the user the account is disabled and can not be used to log in. 
+
+The issue was reported informing the following steps to reproduce the problem:
+
+1.) Disable test account in Firebase Console
+2.) Attempt to log in using that account through Firebase UI pre-made activity
+3.) Wait animation begins at the top of the screen, a translucent overlay appears
+4.) Activity hangs and never completes. No output or errors of any kind.
+
+Changes to the source code files
+
+***
+
+To fix this issue, was necessary to change 4 files.
+
+Changes made to AuthUiActivity.java:
+
+![AuthUiActivity.java](https://i.imgur.com/IWEIioc.png)
+
+Changes made to strings.xml:
+
+![strings.xml](https://i.imgur.com/vWhtezq.png)
+
+Changes made to ErrorCodes.java:
+
+![ErrorCodes.java](https://i.imgur.com/3P67Vjb.png)
+
+Changes made to SocialProviderResponseHandler.java:
+
+![SocialProviderResponseHandler.java](https://i.imgur.com/6N2y4in.png)
+
+***
+
+## Design of the fix
+
+The solve this issue was necessary to add a new test condition on the failure handler to verify if the current error is a FirebaseAuthInvalidUserException. When the error is of the expected type, adds a message to the UI to inform the user about the inactive account problem. 
