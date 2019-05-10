@@ -47,7 +47,7 @@ After that we went on to analyze the Twitter sign in situation. But we discovere
 
 The source files modified on this issue were:
 * Addition of a new error code named CANCELED_BY_USER
-* * com.firebase.ui.auth.ErrorCodes.java - this file contains error codes and friendly messages regarding those codes
+ * com.firebase.ui.auth.ErrorCodes.java - this file contains error codes and friendly messages regarding those codes
 
 ![ErrorCodes.java](https://i.imgur.com/9KJSUPJ.png)
 
