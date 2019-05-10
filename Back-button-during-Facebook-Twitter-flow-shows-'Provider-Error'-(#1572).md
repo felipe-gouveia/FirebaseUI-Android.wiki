@@ -16,6 +16,8 @@ _Access Interface_ <br>
 | Facebook |<br>
 | Twitter  |<br>
 
+![User Case of the Issue](https://i.imgur.com/KVIv06l.png)
+
 # Design of the fix
 
 Looking into the problem we understood that the error information was being shown wrongly and the cause of that could be:
