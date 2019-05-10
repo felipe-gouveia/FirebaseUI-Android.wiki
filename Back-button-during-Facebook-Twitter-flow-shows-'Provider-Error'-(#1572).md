@@ -62,5 +62,10 @@ Then, we corrected the implementation of the _onCancel()_ callback with the new 
 
 # Submit the fix 
 
+Before submitting the pull request, we need to comply with two requirements of quality standards.
+
+The first one is the Travis CI build, all changes must comply with the project guidelines and build should pass.
+The second on is the acceptance of a Contributor License Agreement that states that we own the intellectual property that is being PR'ed.
+
 A Pull Request on the FirebaseUI-Android project's Github with our fix to this issue can be found at https://github.com/firebase/FirebaseUI-Android/pull/1630. Although it hasn't been merged yet, we already passed the necessary checks before the code review.
 
