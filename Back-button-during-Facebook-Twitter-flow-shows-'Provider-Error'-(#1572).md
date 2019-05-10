@@ -45,10 +45,10 @@ After that we went on to analyze the Twitter sign in situation. But we discovere
 
 The source files modified on this issue were:
 * Addition of a new error code named CANCELED_BY_USER
-   * _com.firebase.ui.auth.ErrorCodes.java_ - this file contains error codes and friendly messages regarding those codes
+   * _**com.firebase.ui.auth.ErrorCodes.java**_ - this file contains error codes and friendly messages regarding those codes
 
 * Changes in the implementation of onCancel() callback response
-   * _com.firebase.ui.auth.data.remote.FacebookSignInHandler.java_ - this files contains the implementation logic of the facebook login callbacks (failure, cancel, success)
+   * _**com.firebase.ui.auth.data.remote.FacebookSignInHandler.java**_ - this files contains the implementation logic of the facebook login callbacks (failure, cancel, success)
 
 # Fix source code
 
