@@ -12,10 +12,10 @@ To solution proposed to solve this issue, was show a message that tells the user
 
 The issue was reported informing the following steps to reproduce the problem:
 
-1.) Disable test account in Firebase Console
-2.) Attempt to log in using that account through Firebase UI pre-made activity
-3.) Wait animation begins at the top of the screen, a translucent overlay appears
-4.) Activity hangs and never completes. No output or errors of any kind.
+1. Disable test account in Firebase Console
+2. Attempt to log in using that account through Firebase UI pre-made activity
+3. Wait animation begins at the top of the screen, a translucent overlay appears
+4. Activity hangs and never completes. No output or errors of any kind.
 
 Changes to the source code files
 
