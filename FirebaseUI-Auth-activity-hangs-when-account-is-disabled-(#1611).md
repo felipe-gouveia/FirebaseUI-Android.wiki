@@ -46,19 +46,17 @@ The source files modified on this issue were:
 
 # Fix source code
 
-To fix this issue, was necessary to change 4 files.
-
-Changes made to AuthUiActivity.java:
-
-![AuthUiActivity.java](https://i.imgur.com/IWEIioc.png)
-
-Changes made to strings.xml:
+We added a new value to strings.xml that is meant to be used to display a message to the user when the an error related with sign in of disabled accounts occur.
 
 ![strings.xml](https://i.imgur.com/vWhtezq.png)
 
-Changes made to ErrorCodes.java:
+We created a new error code in _ErrorCodes.java_ named "**ERROR_USER_DISABLED**" with a corresponding details message targetting the developers log.
 
 ![ErrorCodes.java](https://i.imgur.com/3P67Vjb.png)
+
+When the User chooses only Facebook as possible provider, the failure fallback will send it to the provider picker screen, then we must add a verification here if we have received our newly created ERROR_USER_DISABLED to display a our strings.xml created message to the user.
+
+![AuthUiActivity.java](https://i.imgur.com/IWEIioc.png)
 
 Changes made to SocialProviderResponseHandler.java:
 
