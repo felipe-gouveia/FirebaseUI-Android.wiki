@@ -41,7 +41,8 @@ The source files modified on this issue were:
 * Changes in the implementation of onFailure() callback response
    * _**com.firebase.ui.auth.viewmodel.idp.SocialProviderResponseHandler.java**_ - this files contains the some implementation logic to handle response from the sign in providers and bring the credentials activity up.
 
-
+* Addition of check for our ERROR_USER_DISABLED code in handleSignInResponse()
+   * _**com.firebase.uidemo.auth.AuthUiActivity.java**_ - this files constructs the view for the auth picker screen where the User chooses the provider.
 
 # Fix source code
 
