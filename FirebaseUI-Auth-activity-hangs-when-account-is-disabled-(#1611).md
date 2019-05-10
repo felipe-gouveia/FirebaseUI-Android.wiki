@@ -1,8 +1,8 @@
 # The issue
+The issue can be found at [#1572](https://github.com/firebase/FirebaseUI-Android/issues/1611). 
+When you have a disabled account in Firebase console and try to login through FirebaseUI using that account then the user gets stuck with an animation that never finishes.
 
-There is an issue when you have an inactive account and tries to login through Firebase UI using that account. The user tries to log in and get stuck with the animation that never finishes.
-
-To solution proposed to solve this issue, was show a message that tells the user the account is disabled and can not be used to log in. 
+The solution proposed to solve this issue, was show a message that tells the user the account is disabled and can not be used to log in. 
 
 The issue was reported informing the following steps to reproduce the problem:
 
