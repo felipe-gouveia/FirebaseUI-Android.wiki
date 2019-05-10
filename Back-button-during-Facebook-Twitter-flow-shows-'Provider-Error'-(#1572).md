@@ -29,8 +29,7 @@ We started by debbugging the application sign in process in order to better unde
 ```
 @Override
         public void onCancel() {
-            setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(
-                    ErrorCodes.CANCELED_BY_USER, "Sign in process canceled")));
+            onError(new FacebookException());
         }
 
         @Override
