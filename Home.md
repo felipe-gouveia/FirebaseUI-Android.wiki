@@ -7,7 +7,8 @@ Erica Lima - up201802163@fe.up.pt<br>
 Felipe Gouveia – up201802164@fe.up.pt <br>
 José Ustra - up201708895@fe.up.pt
 
-
+# Task 1
+[Task 1](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Task-1)
 
 # Issues
 [Issue 1](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Issue-1)<br>
