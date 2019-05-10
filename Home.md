@@ -10,5 +10,5 @@ José Ustra - up201708895@fe.up.pt
 
 
 # Issues
-[Issue 1](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Issue-1)
+[Issue 1](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Issue-1)<br>
 [Issue 2](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Issue-2)
