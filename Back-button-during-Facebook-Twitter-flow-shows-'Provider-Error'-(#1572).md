@@ -56,7 +56,7 @@ Our fix was done by first creating a new error code in _ErrorCodes.java_ named "
 
 ![ErrorCodes.java](https://i.imgur.com/9KJSUPJ.png)
 
-Here we change the class FacebookSignInHandler.jav
+Then, we corrected the implementation of the _onCancel()_ callback with the new error code and a proper message to the user.
 
 ![FacebookSignInHandler.jav](https://i.imgur.com/fy0kQjL.png)
 
