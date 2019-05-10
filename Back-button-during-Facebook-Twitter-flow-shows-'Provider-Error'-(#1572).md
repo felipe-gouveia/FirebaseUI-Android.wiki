@@ -1,15 +1,15 @@
 # The Issue
 The issue can be found at [#1572](https://github.com/firebase/FirebaseUI-Android/issues/1572). 
-It is a request to solve a bug that was occurring when the user is trying to sing in via firebase auth UI by using facebook or twitter provider. During the sign in process if the user press android back the system will show the toast message "Provider error".
+It is a request to solve a bug that was occurring when the user is trying to sign in via FirebaseUI Auth by using Facebook or Twitter providers. During the sign in process if the user pressed the Android system back button a Toast message with the text "Provider error" would show up.
 
 # Requirements
 
 All android devices. <br>
 
-**Give** the user tries to sign in with _Access Interface_ <br>
-**When** the sign in flow<br>
-**And** the user press back<br>
-**Then** FirebaseUI displays “The sign in process was canceled” <br>
+**Given** the User tries to sign in with _Access Interface_ <br>
+**When** the Facebook sign in flow starts<br>
+**And** the User presses the Android system back button<br>
+**Then** the User is prompted back to the FirebaseUI displays “The sign in process was canceled” <br>
 
 _Access Interface_ <br>
 | Facebook |<br>
