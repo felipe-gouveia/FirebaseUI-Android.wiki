@@ -34,6 +34,11 @@ For the twitter we couldn’t be able to fix it because there was other issue th
 
 # Fix source code
 
+![ErrorCodes.java](https://i.imgur.com/9KJSUPJ.png)
+
+
+Here we change the class FacebookSignInHandler.jav
+![FacebookSignInHandler.jav](https://i.imgur.com/fy0kQjL.png)
 
 # Submit the fix 
 
