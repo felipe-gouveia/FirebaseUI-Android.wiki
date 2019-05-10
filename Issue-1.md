@@ -6,11 +6,12 @@ It is a request to solve a bug that was occurring when the user is trying to sin
 
 All android devices. <br>
 
-**Give** the user tries to sign in with _<Access Interface>_<br>
+**Give** the user tries to sign in with _Access Interface_ <br>
 **When** the sign in flow<br>
 **And** the user press back<br>
 **Then** FirebaseUI displays “The sign in process was canceled” <br>
-_<Access Interface>_<br>
+
+_Access Interface_ <br>
 | Facebook |<br>
 | Twitter  |<br>
 
