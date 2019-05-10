@@ -11,5 +11,5 @@ José Ustra - up201708895@fe.up.pt
 [Task 1](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Task-1)
 
 # Issues
-[Back button during Facebook Twitter flow shows 'Provider Error' ](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Back-button-during-Facebook-Twitter-flow-shows-'Provider-Error'-(%231572))<br>
+Issue 1572: [Back button during Facebook Twitter flow shows 'Provider Error' ](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Back-button-during-Facebook-Twitter-flow-shows-'Provider-Error'-(%231572))<br>
 [FirebaseUI Auth activity hangs when account is disabled ](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/FirebaseUI-Auth-activity-hangs-when-account-is-disabled-(%231611))
