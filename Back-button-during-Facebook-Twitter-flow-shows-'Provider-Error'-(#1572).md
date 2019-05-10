@@ -7,7 +7,7 @@ It is a request to solve a bug that was occurring when the user is trying to sig
 * Target platforms: Android API 16+ devices. <br>
 
 **Given** the User tries to sign in with _Access Interface_ <br>
-**When** the _Access Interface_ sign in flow starts<br>
+**When** the Facebook sign in flow starts<br>
   **And** the User presses the Android system back button<br>
 **Then** the User is prompted back to the FirebaseUI provider choose screen <br>
   **And** a Toast message with the text “Sign in process canceled” is shown. <br>
@@ -17,6 +17,7 @@ _Access Interface_ <br>
 | Twitter  |<br>
 
 ![User Case of the Issue](https://i.imgur.com/KVIv06l.png)
+_Figure 1 - UML Use Case Diagram representing User possible actions in the context of the issue_
 
 # Design of the fix
 
