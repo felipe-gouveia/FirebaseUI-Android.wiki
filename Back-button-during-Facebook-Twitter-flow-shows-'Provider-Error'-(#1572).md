@@ -9,16 +9,15 @@ All android devices. <br>
 **Given** the User tries to sign in with _Access Interface_ <br>
 **When** the Facebook sign in flow starts<br>
 **And** the User presses the Android system back button<br>
-**Then** the User is prompted back to the FirebaseUI displays “The sign in process was canceled” <br>
+**Then** the User is prompted back to the FirebaseUI provider choose screen <br>
+**And** a Toast message with the text “Sign in process canceled” is shown. <br>
 
 _Access Interface_ <br>
 | Facebook |<br>
 | Twitter  |<br>
 
-The result was that the FirebaseUI displays "Provider Error", so we had to fix that. 
-
 # Design of the fix
-For the bug in the facebook we changed the onCancel method to this:<br>
+In order to fix the issue we implemented the facebook we changed the onCancel method to this:<br>
 
 `public void onCancel() {                    `<br>
 	`setResult(Resource.<IdpResponse>forFailure(new FirebaseUiException(             ` <br>
