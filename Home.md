@@ -7,9 +7,9 @@ Erica Lima - up201802163@fe.up.pt<br>
 Felipe Gouveia – up201802164@fe.up.pt <br>
 José Ustra - up201708895@fe.up.pt
 
-# Tasks
+# Task 1
 [Task 1 - Choose an open source project](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Task-1)
 
-# Issues
+# Task 3 - Document each issue
 Issue 1572: [Back button during Facebook Twitter flow shows 'Provider Error' ](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Back-button-during-Facebook-Twitter-flow-shows-'Provider-Error'-(%231572))<br>
 Issue 1611: [FirebaseUI Auth activity hangs when account is disabled ](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/FirebaseUI-Auth-activity-hangs-when-account-is-disabled-(%231611))
