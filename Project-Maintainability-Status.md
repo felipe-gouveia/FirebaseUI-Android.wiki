@@ -6,7 +6,7 @@
 |  Documented Releases  | Are all releases documented with their corresponding changes? | A|  |
 |  Traceability of Changes  | Are all changes of features/bugs traceable to their corresponding code changes? | A|  |
 |  Software Metada  | Are all changes traceable to who/when/why? | A |  |
-| Installation Instructions |   |   |  |
+| Installation Instructions | Does the project provide any installation instructions to users?  | A |  |
 | Contributing Process Instructions  | Does the project provide any instructions on how to contribute? | B | Although present and really well explained about the licenses and requirements to contribute, the sample app is not cleared defined as a way to test for new contributors and that caused a bit of confusion |
 
 # Source-code
@@ -14,8 +14,10 @@
 | Avaliation Criteria | Description  | Grade  |  Commentary |
 |---|---|---|---|
 |  Follows strict code guidelines  | Does the development follows any code standards?  | A |  |
-|  CI Implementation | Is there   |   |  |
-|   |   |   |  |
+|  CI Implementation | Is there any implemented environment for continuous integration?  | A |  |
+|  Code coverage of  |   |   |  |
+|  Easiness to Apply Corrective Maintenance  | Are new bugs discovered easy to be fixed?  | B  |  |
+|  Simple Code Units  | Does the project comply with the "Write short units of code?"  | E | From our perspective as contributors, the files we dealt were usually way bigger than 15 lines of code |
 
 # Community Support
 
