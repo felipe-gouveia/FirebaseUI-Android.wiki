@@ -3,7 +3,8 @@
 
 | Avaliation Criteria | Description  | Grade  |  Commentary |
 |---|---|---|---|
-|  Releases Documented  |   | A|  |
+|  Documented Releases  | Are all releases documented with their corresponding changes? | A|  |
+|  Traceability of Changes  | Are all changes of features/bugs traceable to their corresponding code changes? | A|  |
 | Installation Instructions |   |   |  |
 | Contributing Process Instructions  | Does the project provide any instructions on how to contribute? | B | Although present and really well explained about the licenses and requirements to contribute, the sample app is not cleared defined as a way to test for new contributors and that caused a bit of confusion |
 
