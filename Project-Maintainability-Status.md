@@ -16,8 +16,9 @@
 |  Follows strict code guidelines  | Does the development follows any code standards?  | A |  |
 |  CI Implementation | Is there any implemented environment for continuous integration?  | A |  |
 |  Code coverage of  |   |   |  |
+|  Duplicate code |   |   |  |
 |  Easiness to Apply Corrective Maintenance  | Are new bugs discovered easy to be fixed?  | B  |  |
-|  Simple Code Units  | Does the project comply with the "Write short units of code?"  | E | From our perspective as contributors, the files we dealt were usually way bigger than 15 lines of code |
+|  Simple Code Units  | Does the project comply with the "Write short units of code?"  | E | From our perspective as contributors, the files we dealt were usually way bigger than 15 lines of code. We recommend analyzing what classes could be split into smaller units |
 
 # Community Support
 
