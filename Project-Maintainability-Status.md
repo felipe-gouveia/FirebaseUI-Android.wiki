@@ -8,6 +8,8 @@
 | Installation Instructions |   |   |  |
 | Contributing Process Instructions  | Does the project provide any instructions on how to contribute? | B | Although present and really well explained about the licenses and requirements to contribute, the sample app is not cleared defined as a way to test for new contributors and that caused a bit of confusion |
 
+## Final Documentation Grade: B
+
 # Source-code
 
 | Avaliation Criteria | Description  | Grade  |  Commentary |
