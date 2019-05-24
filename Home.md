@@ -12,7 +12,7 @@ José Ustra - up201708895@fe.up.pt
 
 # Task 2 - Candidate issues
 Main Issue #1 - [Issue 1572](https://github.com/firebase/FirebaseUI-Android/issues/1572)<br>
-Main Issue #2 - [~Issue 879~](https://github.com/firebase/FirebaseUI-Android/issues/879)<br>
+Main Issue #2 - [Issue 879](https://github.com/firebase/FirebaseUI-Android/issues/879)<br>
 Plan B - [Issue 1611](https://github.com/firebase/FirebaseUI-Android/issues/1611)
 
 # Task 3 - Document each issue
