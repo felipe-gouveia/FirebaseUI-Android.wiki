@@ -3,7 +3,7 @@
 
 | Avaliation Criteria | Description  | Grade  |  Commentary |
 |---|---|---|---|
-|  Releases Documented  |   | A |  |
+|  Releases Documented  |   |A|  |
 | Installation Instructions |   |   |  |
 | Contributing Process Instructions  | Does the project provide any instructions on how to contribute? | B | Although present and really well explained about the licenses and requirements to contribute, the sample app is not cleared defined as a way to test for new contributors and that caused a bit of confusion |
 
@@ -11,7 +11,7 @@
 
 | Avaliation Criteria | Description  | Grade  |  Commentary |
 |---|---|---|---|
-|  Follows strict code guidelines  | Does the development follows any code standards?  | A |  |
+|  Follows strict code guidelines  | Does the development follows any code standards?  |A|  |
 |   |   |   |  |
 |   |   |   | |
 
@@ -19,6 +19,6 @@
 
 | Avaliation Criteria | Description  | Grade  | Commentary |
 |---|---|---|---|
-|  Maintainers TTR  | How long do maintainers take to respond to opened issues?  | B | When Pull Requests were opened, maintainers took 1 day to a week to respond about approval or provide commentary |
+|  Maintainers TTR  | How long do maintainers take to respond to opened issues?  |B| When Pull Requests were opened, maintainers took 1 day to a week to respond about approval or provide commentary |
 |   |   |   |  |
 |   |   |   |  |
