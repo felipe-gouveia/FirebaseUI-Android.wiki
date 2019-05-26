@@ -20,4 +20,4 @@ Issue 1572: [Back button during Facebook Twitter flow shows 'Provider Error' ](h
 Issue 1611: [FirebaseUI Auth activity hangs when account is disabled ](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/FirebaseUI-Auth-activity-hangs-when-account-is-disabled-(%231611))
 
 # Task 4 
-[Project Maintainability Status] (https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Project-Maintainability-Status)
+[Project Maintainability Status](https://github.com/felipe-gouveia/FirebaseUI-Android/wiki/Project-Maintainability-Status)
