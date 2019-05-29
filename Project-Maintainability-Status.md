@@ -3,8 +3,8 @@
 
 | Avaliation Criteria | Description  | Grade  |  Commentary |
 |---|---|---|---|
-|  Documented Releases  | Are all releases documented with their corresponding changes? | A|  |
-|  Traceability of Changes  | Are all changes of features/bugs traceable to their corresponding code changes? | A|  |
+|  Documented Releases  | Are all releases documented with their corresponding changes? | A| All documentation of the project outside of github is found at https://firebaseopensource.com/projects/firebase/firebaseui-android/ |
+|  Traceability of Changes  | Are all changes of features/bugs traceable to their corresponding code changes? | C |  Not found on the documentation outside of Github, but traceable inside of issues in Github. Traceability of changes should be kept from version to version also in the documentation with links to commits/issues on github |
 |  Software Metada  | Are all changes traceable to who/when/why? | A |  |
 | Installation Instructions | Does the project provide any installation instructions to users?  | A |  |
 | Contributing Process Instructions  | Does the project provide any instructions on how to contribute? | B | Although present and really well explained about the licenses and requirements to contribute, the sample app is not cleared defined as a way to test for new contributors and that caused a bit of confusion |
