@@ -13,11 +13,11 @@
 
 | Avaliation Criteria | Description  | Grade  |  Commentary |
 |---|---|---|---|
-|  Follows strict code guidelines  | Does the development follows any code standards?  | A |  |
+|  Follows strict code guidelines  | Does the development follows any code standards?  | A | Pushing to repository is not possible unless if standard are followed |
 |  CI Implementation | Is there any implemented environment for continuous integration?  | A |  |
-|  Code coverage of tests |   |   |  |
-|  Duplicate code |   |   |  |
-|  Easiness to Apply Corrective Maintenance  | Are new bugs discovered easy to be fixed?  | B  |  |
+|  Testing and Coverage |  Has unit tests implemented and provides code coverage analysis?  |   |  |
+|  Absence of duplicated code | Does the project provide a clean code without duplication of units? | D | Maybe this is an issue on reviewing the commits done to the repository where reviewers might not be taking this into account |
+|  Easiness to Apply Corrective Maintenance  | Are new bugs discovered easy to be fixed?  | B  | Based on issues 1572 and 1611 |
 |  Simple Code Units  | Does the project comply with the "Write short units of code?"  | E | From our perspective as contributors, the files we dealt were usually way bigger than 15 lines of code. We recommend analyzing what classes could be split into smaller units |
 
 # Community Support
@@ -25,5 +25,5 @@
 | Avaliation Criteria | Description  | Grade  | Commentary |
 |---|---|---|---|
 |  Maintainers TTR  | How long do maintainers take to respond to opened issues?  |B| When Pull Requests were opened, maintainers took 1 day to a week to respond about approval or provide commentary |
-| Community Profile  | Provides README, Code of conduct, Contributing, License, Issue templates and Pull requests template  | B  | Provides a partial issue template that guides, but doesn't establish a standard |
+| Community Profile  | Provides README, Code of conduct, Contributing, License, Issue templates and Pull requests template  | B  | Provides a partial issue template that guides, but doesn't establish a standard? |
 |   |   |   |  |
