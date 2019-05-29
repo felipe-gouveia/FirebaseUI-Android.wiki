@@ -30,9 +30,13 @@
 
 
 # Calculation
-The score is based on the linear sum of the grades weighted by their individual score as follows:
-A - Weight 0.3
-B - Weight 0.2
-C - Weight 0.2
-D - Weight 0.3
-E - Weight 0.4
+The score is based on the linear sum of the grades weighted by their individual scores divided by the number of graded items in each group as follows:
+* A - Weight 0.3 (Final score: Range 18 to 20)
+* B - Weight 0.2 (Final score: Range 16 to 17.9)
+* C - Weight 0.2 (Final score: Range 14 to 15.9)
+* D - Weight 0.3 (Final score: Range 10 to 13.9)
+* E - Weight 0.4 (Final score: Range 0 to 10)
+
+1. Documentation
+
+
