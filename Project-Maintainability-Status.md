@@ -27,3 +27,12 @@
 |  Maintainers TTR  | How long do maintainers take to respond to opened issues?  |B| When Pull Requests were opened, maintainers took 1 day to a week to respond about approval or provide commentary |
 | Community Profile  | Provides README, Code of conduct, Contributing, License, Issue templates and Pull requests template  | B  | Provides a partial issue template that guides, but doesn't establish a standard? |
 |   |   |   |  |
+
+
+# Calculation
+The score is based on the linear sum of the grades weighted by their individual score as follows:
+A - Weight 0.3
+B - Weight 0.2
+C - Weight 0.2
+D - Weight 0.3
+E - Weight 0.4
