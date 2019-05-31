@@ -28,14 +28,21 @@
 | Community Profile  | Provides README, Code of conduct, Contributing, License, Issue templates and Pull requests template  | 4 | Provides a partial issue template that guides, but don't establish a standard? |
 
 
-# Calculation
-The score is based on the linear sum of the grades weighted by their individual scores divided by the number of graded items in each group as follows:
-* 5 - Final score: 
-* 4 - Final score: 
-* 3 - Final score: 
-* 2 - Final score:
-* 1 - Final score:
+# How to calculate
+
+The score is based on the linear sum of the grades:
+
+65 a 50: Exceptional 
+49 a 30: Very good
+29 to 15: Good
+15 to 0: Need many improvements
+
+# Final Score by category:
 
 1. Documentation: 21
+2. Source-code: 19
+3. Community Support: 8
 
+# Project score
 
+### 48 -> Very good
