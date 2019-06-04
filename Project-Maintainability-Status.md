@@ -30,19 +30,15 @@
 
 # How to calculate
 
-The score is based on the linear sum of the grades:
+The score is based on the linear sum of the grades divided by the number of graded items in the category:
 
-65 a 50: Exceptional 
-49 a 30: Very good
-29 to 15: Good
-15 to 0: Need many improvements
+4,1 a 5: Exceptional 
+3,1 a 4,0: Very good
+2,1 to 3,0: Good
+0 to 2,0: Needs improvements
 
 # Final Score by category:
 
-1. Documentation: 21
-2. Source-code: 19
-3. Community Support: 8
-
-# Project score
-
-### 48 -> Very good
+1. Documentation: 4,2 (Exceptional)
+2. Source-code: 3,16 (Very Good)
+3. Community Support: 4 (Very Good)
