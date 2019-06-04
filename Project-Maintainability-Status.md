@@ -32,10 +32,10 @@
 
 The score is based on the linear sum of the grades divided by the number of graded items in the category:
 
-4,1 a 5: Exceptional 
-3,1 a 4,0: Very good
-2,1 to 3,0: Good
-0 to 2,0: Needs improvements
+* 4,1 a 5: Exceptional 
+* 3,1 a 4,0: Very good
+* 2,1 to 3,0: Good
+* 0 to 2,0: Needs improvements
 
 # Final Score by category:
 
